@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Undeniable Roadmap: 12 Weeks to Mastery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>The Undeniable Roadmap 🚀</h1>
+            <p>From Year 2 Student to Technical Translator (PM/SA/Data)</p>
+            
+            <div class="progress-container">
+                <div class="progress-header">
+                    <span>Progress</span>
+                    <span id="progress-text">0%</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div id="progress-bar" class="progress-bar-fill"></div>
+                </div>
+            </div>
+        </header>
+
+        <div id="roadmap-container">
+            <div class="phase">
+                <h2>Phase 1: The Toolbox (Weeks 1-5)</h2>
+                <p class="phase-desc">Building the hard skills foundation.</p>
+                
+                <div class="week-card">
+                    <h3>Weeks 1-2: SQL Mastery</h3>
+                    <ul class="checklist">
+                        <li data-id="w1-1">
+                            Basic Querying: SELECT, FROM, WHERE 
+                            <a href="https://www.w3schools.com/sql/sql_select.asp" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Learn @W3Schools]</a>
+                        </li>
+                        <li data-id="w1-2">
+                            Filtering: IN, BETWEEN, LIKE, NULL 
+                            <a href="https://www.w3schools.com/sql/sql_where.asp" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Learn Logic]</a>
+                        </li>
+                        <li data-id="w1-3">
+                            Aggregations: COUNT, SUM, GROUP BY 
+                            <a href="https://www.w3schools.com/sql/sql_groupby.asp" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Learn Grouping]</a>
+                        </li>
+                        <li data-id="w1-4">
+                            <strong>The Must-Have:</strong> JOINS (Left vs Inner) 
+                            <a href="https://www.w3schools.com/sql/sql_join.asp" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Visual Guide]</a>
+                        </li>
+                        <li data-id="w1-5">
+                            Practice: SQL 50 Study Plan 
+                            <a href="https://leetcode.com/studyplan/top-sql-50/" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Practice @LeetCode]</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="week-card">
+                    <h3>Weeks 3-4: Python for Data</h3>
+                    <ul class="checklist">
+                        <li data-id="w3-1">
+                            Pandas Basics: DataFrame & Loading Data 
+                            <a href="https://www.kaggle.com/learn/pandas" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Full Course @Kaggle]</a>
+                        </li>
+                        <li data-id="w3-2">
+                            Data Cleaning: dropna, fillna, duplicates 
+                            <a href="https://realpython.com/python-data-cleaning-numpy-pandas/" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Guide]</a>
+                        </li>
+                        <li data-id="w3-3">
+                            Manipulation: .loc, .iloc, Filtering 
+                            <a href="https://pandas.pydata.org/docs/user_guide/indexing.html" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Docs]</a>
+                        </li>
+                        <li data-id="w3-4">
+                            Merging Data: pd.merge() 
+                            <a href="https://pandas.pydata.org/pandas-docs/stable/user_guide/merging.html" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Docs]</a>
+                        </li>
+                        <li data-id="w3-5">
+                            Dataset Hunting: Find one "Dirty" dataset 
+                            <a href="https://www.kaggle.com/datasets?tags=13208-dirty+data" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Search Kaggle]</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="week-card">
+                    <h3>Week 5: Applied AI & Visualization</h3>
+                    <ul class="checklist">
+                        <li data-id="w5-1">
+                            Scikit-Learn: Linear Regression 
+                            <a href="https://scikit-learn.org/stable/modules/linear_model.html#ordinary-least-squares" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Docs]</a>
+                        </li>
+                        <li data-id="w5-2">
+                            Scikit-Learn: K-Means Clustering 
+                            <a href="https://realpython.com/k-means-clustering-python/" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Tutorial]</a>
+                        </li>
+                        <li data-id="w5-3">
+                            Viz Tool: Download Tableau Public 
+                            <a href="https://www.tableau.com/products/public/download" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Download]</a>
+                        </li>
+                        <li data-id="w5-4">
+                            Tableau Basics: Getting Started Video 
+                            <a href="https://www.youtube.com/watch?v=aHaOIvR00So" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Watch Video]</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="phase">
+                <h2>Phase 2: The Capstone Project (Weeks 6-10)</h2>
+                <p class="phase-desc">Creating the masterpiece.</p>
+                
+                <div class="week-card">
+                    <h3>Week 6: Problem Finding (PM Skills)</h3>
+                    <ul class="checklist">
+                        <li data-id="w6-1">
+                            Think like a PM: "The 5 Whys" 
+                            <a href="https://buffer.com/resources/5-whys/" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Read Concept]</a>
+                        </li>
+                        <li data-id="w6-2">
+                            Define Business Metric (KPIs) 
+                            <a href="https://www.investopedia.com/terms/k/kpi.asp" target="_blank" class="resource-link" onclick="event.stopPropagation()">[What is KPI?]</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="week-card">
+                    <h3>Weeks 7-8: Analysis Execution</h3>
+                    <ul class="checklist">
+                        <li data-id="w7-1">
+                            Exploratory Data Analysis (EDA) 
+                            <a href="https://towardsdatascience.com/exploratory-data-analysis-8fc1cb20fd15" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Step-by-Step]</a>
+                        </li>
+                        <li data-id="w7-2">
+                            Feature Engineering Basics 
+                            <a href="https://www.kaggle.com/learn/feature-engineering" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Kaggle Course]</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="week-card">
+                    <h3>Weeks 9-10: Storytelling Dashboard</h3>
+                    <ul class="checklist">
+                        <li data-id="w9-1">
+                            Dashboard Design Principles 
+                            <a href="https://uxplanet.org/10-rules-for-better-dashboard-design-ef68189d734c" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Read UX Guide]</a>
+                        </li>
+                        <li data-id="w9-2">
+                            Storytelling with Data 
+                            <a href="https://www.storytellingwithdata.com/blog" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Inspiration]</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="phase">
+                <h2>Phase 3: The Pitch (Weeks 11-12)</h2>
+                <p class="phase-desc">Selling your skills.</p>
+                
+                <div class="week-card">
+                    <h3>Weeks 11-12: Portfolio & Pitch</h3>
+                    <ul class="checklist">
+                        <li data-id="w11-1">
+                            How to write a Case Study 
+                            <a href="https://www.coursera.org/articles/ux-case-study" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Guide]</a>
+                        </li>
+                        <li data-id="w11-2">
+                            Deploy to GitHub Pages 
+                            <a href="https://pages.github.com/" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Tutorial]</a>
+                        </li>
+                        <li data-id="w11-3">
+                            Resume Action Verbs 
+                            <a href="https://hls.harvard.edu/dept/opia/job-search-toolkit/action-verbs/" target="_blank" class="resource-link" onclick="event.stopPropagation()">[Harvard List]</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Built by Me | <a href="#" onclick="resetProgress()">Reset Progress</a></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
